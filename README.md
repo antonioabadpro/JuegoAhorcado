@@ -30,7 +30,7 @@ La aplicación recrea el juego del ahorcado bajo las siguientes especificaciones
 ## 🛠️ Tecnologías y Herramientas
 
 * **Lenguaje:** Java (JDK 21).
-* * **IDE:** NetBeans 22.
+* **IDE:** NetBeans 22.
 * **Medición y Métricas:** Process Dashboard (PD)
 
 ## 📊 Metodología de Medición
